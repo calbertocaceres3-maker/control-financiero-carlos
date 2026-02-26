@@ -1,0 +1,40 @@
+Fecha,Tipo,Detalle,Monto
+2024-01-24,Gasto,Monotributo,-15512
+2024-02-07,Gasto,Monotributo,-15510
+2024-03-14,Ingreso,Sueldo quincena Marzo,165000
+2024-04-12,Ingreso,Sueldo quincena,190000
+2024-04-17,Gasto,Monotributo Abril,-15510
+2024-04-30,Ingreso,Sueldo quincena,190000
+2024-05-15,Ingreso,Sueldo quincena,190000
+2024-05-31,Ingreso,Sueldo quincena aumento,205000
+2024-06-04,Ingreso,Medio aguinaldo,205000
+2024-06-14,Ingreso,Sueldo quincena,205000
+2024-06-19,Gasto,Monotributo,-15510
+2024-06-28,Ingreso,Sueldo quincena,205000
+2024-07-12,Ingreso,Sueldo quincena,205000
+2024-07-31,Ingreso,Sueldo quincena aumento,225000
+2024-08-15,Ingreso,Sueldo quincena,225000
+2024-08-30,Ingreso,Sueldo quincena,225000
+2024-09-13,Ingreso,Sueldo quincena,225000
+2024-09-27,Ingreso,Sueldo quincena aumento,275000
+2024-10-08,Gasto,Vale a cuenta,-50000
+2024-10-15,Ingreso,Sueldo quincena (descontado vale),225000
+2024-10-31,Ingreso,Sueldo quincena aumento,300000
+2024-11-15,Ingreso,Sueldo quincena,300000
+2024-11-29,Ingreso,Sueldo quincena,300000
+2024-12-04,Ingreso,Medio aguinaldo,300000
+2024-12-13,Ingreso,Sueldo + caja navideña,320000
+2024-12-27,Ingreso,Sueldo quincena,300000
+2025-01-14,Ingreso,Sueldo quincena aumento,325000
+2025-02-27,Ingreso,Sueldo quincena aumento,375000
+2025-05-12,Ingreso,Quincena parcial cheques,344600
+2025-05-15,Ingreso,Resto quincena efectivo,80000
+2025-05-30,Ingreso,Sueldo quincena aumento,425000
+2025-06-13,Ingreso,Resto aguinaldo + quincena,439500
+2025-07-01,Ingreso,Sueldo quincena,425000
+2025-07-15,Ingreso,Sueldo quincena aumento,450000
+2025-09-15,Ingreso,Sueldo quincena aumento,475000
+2025-10-01,Ingreso,Sueldo quincena,475000
+2026-01-15,Ingreso,Sueldo quincena aumento,525000
+2026-01-30,Ingreso,Sueldo quincena transferido,525000
+2026-02-13,Ingreso,Sueldo quincena transferido,525000
